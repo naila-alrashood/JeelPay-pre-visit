@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeel Pay Pre-Visit Report - RZM</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for professional look */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb;
+        }
+        .card {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.06);
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-2px);
+        }
+        .metric-value {
+            line-height: 1;
+        }
+        .section-heading {
+            border-left: 4px solid #064e3b; /* Emerald 900 */
+        }
+        /* Simple utility for subtle text effect */
+        .text-emerald-shadow {
+            text-shadow: 1px 1px 2px rgba(6, 78, 59, 0.3);
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#064e3b',
+                        'secondary': '#10b981',
+                        'accent': '#f59e0b',
+                    },
+                }
+            }
+        }
+
+        // Simple script to toggle detail visibility on mobile if needed, though mostly relying on static layout
+        function toggleDetails(id) {
+            const element = document.getElementById(id);
+            if (element.classList.contains('hidden')) {
+                element.classList.remove('hidden');
+            } else {
+                element.classList.add('hidden');
+            }
+        }
+    </script>
+</head>
+<body class="p-4 md:p-8">
+
+    <div class="max-w-7xl mx-auto bg-white rounded-xl shadow-2xl p-6 md:p-10">
+        
+        <!-- Header & Executive Summary -->
+        <header class="mb-8 border-b-4 border-primary pb-4">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 tracking-tight">Jeel Pay Pre-Visit Report</h1>
+            <p class="text-xl md:text-2xl mt-2 text-primary font-medium">Seed Stage | EdTech & FinTech Payment Solution</p>
+            <div class="mt-4 flex flex-wrap gap-4 text-sm font-semibold">
+                <span class="bg-primary text-white px-3 py-1 rounded-full shadow-lg">Holding Period: 23 Months</span>
+                <span class="bg-accent text-gray-900 px-3 py-1 rounded-full shadow-lg">Recent Valuation: <span class="font-extrabold">M/$ 26.67</span></span>
+                <span class="bg-gray-200 text-gray-700 px-3 py-1 rounded-full shadow-md">MOIC (Pre-Follow-on): <span class="font-extrabold">1.45×</span></span>
+            </div>
+        </header>
+
+        <!-- Investment Details -->
+        <section class="mb-10">
+            <h2 class="text-2xl font-bold section-heading pl-3 mb-4 text-gray-800">Investment Summary (RZM Position)</h2>
+            <!-- Adjusted to lg:grid-cols-3 as one card was removed -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Instrument & Amount -->
+                <div class="card bg-gray-50 p-5 rounded-xl border border-gray-200">
+                    <p class="text-sm font-semibold text-gray-500">Instrument / Amount</p>
+                    <p class="metric-value text-xl font-bold text-primary mt-1">SAFE Note</p>
+                    <p class="text-2xl font-extrabold text-gray-900 mt-2">USD 666,575.47</p>
+                </div>
+                <!-- Valuation Cap -->
+                <div class="card bg-gray-50 p-5 rounded-xl border border-gray-200">
+                    <p class="text-sm font-semibold text-gray-500">Valuation Cap</p>
+                    <p class="text-xl font-bold text-gray-900 mt-1">SAFE</p>
+                    <p class="text-2xl font-extrabold text-primary mt-2">M/$ 14.66</p>
+                </div>
+                <!-- RZM Ownership -->
+                <div class="card bg-primary p-5 rounded-xl text-white">
+                    <p class="text-sm font-semibold opacity-80">RZM Shares & Ownership</p>
+                    <p class="metric-value text-3xl font-extrabold mt-1">3.64%</p>
+                    <p class="text-sm font-medium mt-2">45,454 shares / 1,250,000 total outstanding</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Business & Performance (Q3 2025) -->
+        <section class="mb-10">
+            <h2 class="text-2xl font-bold section-heading pl-3 mb-4 text-gray-800">Q3 2025 Business Performance</h2>
+            <!-- Adjusted to lg:grid-cols-3 as one card was removed -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- YoY Growth -->
+                <div class="card bg-secondary p-5 rounded-xl text-white flex flex-col justify-between">
+                    <p class="text-sm font-semibold">YoY Sales Growth (S1 2025 vs S1 2024)</p>
+                    <div class="metric-value text-5xl font-extrabold mt-2 tracking-tighter">2.7×</div>
+                    <p class="text-xs mt-1 opacity-80">SAR 394M (S1 '25) vs SAR 146M (S1 '24)</p>
+                </div>
+                
+                <!-- Education Partners -->
+                <div class="card bg-white p-5 rounded-xl border-b-4 border-accent">
+                    <p class="text-sm font-semibold text-gray-500">Education Partners</p>
+                    <div class="metric-value text-4xl font-extrabold text-accent mt-1">500+</div>
+                </div>
+                
+                <!-- Active Students -->
+                <div class="card bg-white p-5 rounded-xl border-b-4 border-primary">
+                    <p class="text-sm font-semibold text-gray-500">Active Students</p>
+                    <div class="metric-value text-4xl font-extrabold text-primary mt-1">42,000+</div>
+                </div>
+            </div>
+
+            <!-- Products & Compliance -->
+            <!-- Adjusted to md:grid-cols-1 as one card was removed -->
+            <div class="mt-8 grid md:grid-cols-1 gap-6">
+                <div class="card bg-gray-50 p-6 rounded-xl border border-gray-200">
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Core Product Suite</h3>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex items-start">
+                            <span class="text-secondary text-lg mr-2 font-extrabold">•</span>
+                            <span class="font-bold">SNPL (Student Needs Payment Plan):</span> Up to SAR 40k, payable over 12 months.
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-secondary text-lg mr-2 font-extrabold">•</span>
+                            <span class="font-bold">BNPL (Buy Now, Pay Later):</span> ≤ SAR 5k, payable over 6 months.
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-secondary text-lg mr-2 font-extrabold">•</span>
+                            <span class="font-bold">CASH:</span> Direct payment option.
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-secondary text-lg mr-2 font-extrabold">•</span>
+                            <span class="font-bold">Ajeel:</span> Institutional collection service.
+                        </li>
+                    </ul>
+                </div>
+                <!-- Removed Compliance & Operational Health Box -->
+            </div>
+        </section>
+
+        <!-- Operational & Financial Mechanics -->
+        <section class="mb-10">
+            <h2 class="text-2xl font-bold section-heading pl-3 mb-4 text-gray-800">Operational & Funding Mechanics</h2>
+            <div class="grid lg:grid-cols-3 gap-6">
+                <!-- Prior Year Snapshot -->
+                <div class="card bg-emerald-900 text-white p-6 rounded-xl">
+                    <h3 class="text-xl font-bold mb-3">Prior Year Financials</h3>
+                    <ul class="space-y-2">
+                        <li><span class="font-bold">GTV:</span> ~SAR 220M</li>
+                        <li><span class="font-bold">Revenue:</span> ~SAR 18M</li>
+                        <li><span class="font-bold">Gross Profit (GP):</span> ~80%</li>
+                        <li><span class="font-bold">Financing Cost:</span> ~SAR 1.3M (~14% of revenue)</li>
+                    </ul>
+                </div>
+
+                <!-- Cash Recycling & Strategy -->
+                <div class="card bg-white p-6 rounded-xl border border-gray-200">
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Cash Recycling Strategy</h3>
+                    <p class="text-gray-700 mb-3">School discount margin is ~<span class="font-bold text-secondary">8.5%</span>.</p>
+                    <ul class="space-y-2 text-sm text-gray-600 list-disc pl-5">
+                        <li>Shifting <span class="font-bold">30% of schools</span> from 3 to 6 payments to reduce financing needs via cash recycling.</li>
+                        <li>Full-payment option (2% discount) generated <span class="font-bold text-primary">SAR 7M upfront</span>, which can recycle to finance ~<span class="font-bold text-primary">SAR 25M GTV</span>.</li>
+                    </ul>
+                </div>
+
+                <!-- Funding Lines -->
+                <div class="card bg-white p-6 rounded-xl border border-gray-200">
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Current Funding Status</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>Discussions ongoing for a <span class="font-bold text-secondary">SAR 50M facility</span> plus a SAR 20M contribution.</li>
+                        <li>Secured <span class="font-bold">SDB 5-year facility of SAR 50M</span> at 4% for the university/diploma segment.</li>
+                        <li>Plan for an **Equity Round** post the updated financial estimates.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Organization & Governance -->
+        <section class="mb-10">
+            <h2 class="text-2xl font-bold section-heading pl-3 mb-4 text-gray-800">Organization & Governance</h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- Leadership -->
+                <div class="card bg-white p-6 rounded-xl border border-gray-200">
+                    <h3 class="text-xl font-bold text-primary mb-3">Key Leadership & Board</h3>
+                    <div class="space-y-4">
+                        <p>
+                            <span class="font-bold block">CEO & Co-founder:</span> Mohammed Alkhodir
+                        </p>
+                        <p>
+                            <span class="font-bold block">Chairman:</span> Nakeran Fayez Al-Azizi
+                        </p>
+                        <p class="font-semibold text-gray-700">Board Members:</p>
+                        <ul class="list-disc pl-5 text-sm text-gray-600 grid grid-cols-2">
+                            <li>Dr. Abdulrahman Al-Husain</li>
+                            <li>Khaled Al-Yassine</li>
+                            <li>Yousef Al-Yousif</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Key Executives & Governance -->
+                <div class="card bg-white p-6 rounded-xl border border-gray-200">
+                    <h3 class="text-xl font-bold text-primary mb-3">Functional Executives</h3>
+                    <div class="grid grid-cols-2 gap-4 text-sm font-medium">
+                        <p><span class="font-bold">CTO:</span> Musaad Al-Nakib</p>
+                        <p><span class="font-bold">CFO:</span> Turki Al-Saie</p>
+                        <p><span class="font-bold">CISO:</span> Abdullah Al-Shibeel</p>
+                        <p><span class="font-bold">Head of Compliance:</span> Alaa Al-Habishi</p>
+                        <p><span class="font-bold">Head of Risk:</span> Ahmad Al-Mideqil</p>
+                    </div>
+                    <!-- Removed Lesson Learned Card -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Removed Launch & Target Metrics section -->
+
+        <!-- Footer / Closing Notes -->
+        <footer class="pt-6 border-t border-gray-200 text-center text-sm text-gray-500">
+            <p>Report Compiled for RZM Pre-Visit | Data as of Q3 2025.</p>
+        </footer>
+
+    </div>
+</body>
+</html>
